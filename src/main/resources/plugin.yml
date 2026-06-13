@@ -1,0 +1,9 @@
+name: MonsterArenaChallenge
+version: 1.0
+main: de.deinname.arena.Main
+api-version: 1.21
+depend: [Timer]
+commands:
+  arena:
+    description: Manuelle Arena Steuerung
+    aliases: [monsterarena]
